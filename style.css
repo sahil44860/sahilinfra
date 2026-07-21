@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sahil Infrastructure & Transline Technologies</title>
+  <!-- Style CSS Link -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <div class="nav-container">
+      <div class="logo">
+        Sahil Group
+        <span>Infrastructure & Transline</span>
+      </div>
+      <nav>
+        <a href="#about">About</a>
+        <a href="#divisions">Divisions</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="hero-container">
+      <div class="hero-text">
+        <span class="badge">Engineering & Digital Excellence</span>
+        <h1>Constructing Tomorrow. <br><span>Transforming Tech.</span></h1>
+        <p>Leading the nation's progress with world-class civil infrastructure solutions and modern transline digital systems.</p>
+        <div class="btn-group">
+          <a href="#divisions" class="btn-primary">Explore Projects</a>
+          <a href="#contact" class="btn-secondary">Get In Touch</a>
+        </div>
+      </div>
+
+      <div class="stats-card">
+        <div class="stats-grid">
+          <div class="stat-item">
+            <h3>150+</h3>
+            <p>Infrastructure Projects</p>
+          </div>
+          <div class="stat-item">
+            <h3>100%</h3>
+            <p>Digital Security & IT</p>
+          </div>
+          <div class="stat-item">
+            <h3>12+</h3>
+            <p>Years Experience</p>
+          </div>
+          <div class="stat-item">
+            <h3>50+</h3>
+            <p>Government Contracts</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Core Divisions -->
+  <section id="divisions" class="divisions">
+    <h2 class="section-title">Our Core Divisions</h2>
+    <div class="divisions-grid">
+      <div class="card">
+        <div class="card-icon">🏗️ Sahil Infrastructure</div>
+        <h3>Civil Engineering & Construction</h3>
+        <p>Specializing in highways, bridges, heavy foundation engineering, commercial complexes, and urban infrastructure developments.</p>
+        <ul>
+          <li>✓ Earthworks & Substructures</li>
+          <li>✓ Structural & Concrete Works</li>
+          <li>✓ Industrial & Commercial Real Estate</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <div class="card-icon">⚡ Transline Technologies</div>
+        <h3>IT, Automation & Smart Grid</h3>
+        <p>Delivering enterprise software, smart city connectivity, power transline automation, and integrated hardware-software infrastructure.</p>
+        <ul>
+          <li>✓ Enterprise IT Solutions & Infrastructure</li>
+          <li>✓ Smart City & IoT Systems</li>
+          <li>✓ Transline Power & Telecom Networks</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="contact">
+    <div class="contact-container">
+      <h2 style="color: #f59e0b; margin-bottom: 0.5rem;">Contact Sahil Group</h2>
+      <p style="color: #94a3b8; margin-bottom: 2rem;">Partner with us for engineering projects or IT integration services.</p>
+      <form>
+        <div class="form-group">
+          <label>Full Name</label>
+          <input type="text" placeholder="Your Name" />
+        </div>
+        <div class="form-group">
+          <label>Email Address</label>
+          <input type="email" placeholder="name@company.com" />
+        </div>
+        <div class="form-group">
+          <label>Project Details</label>
+          <textarea rows="4" placeholder="How can we assist you?"></textarea>
+        </div>
+        <button type="button" class="btn-submit">Submit Inquiry</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    © 2026 Sahil Infrastructure & Transline Technologies. All rights reserved.
+  </footer>
+
+</body>
+</html>
